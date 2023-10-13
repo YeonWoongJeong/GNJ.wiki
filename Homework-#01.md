@@ -10,7 +10,7 @@
 5. 부산광역시 지도와 사고 위험지역 csv파일을 결합
 ![4](https://github.com/YeonWoongJeong/GNJ/assets/112955733/6098e6ef-bc27-4860-8141-70be58e76795)
 ![캡처](https://github.com/YeonWoongJeong/GNJ/assets/112955733/7bce3c48-d0b7-447e-a653-d33e54c18413)
-6. 지오레퍼런싱(메뉴-레이어-지리참조자를 이용함)
+6. 지오레퍼런싱 수행(메뉴-레이어-지리참조자를 이용함)
 ![8](https://github.com/YeonWoongJeong/GNJ/assets/112955733/f38633aa-cf61-4a4c-bcf6-4e35f03c83df)
 ![9](https://github.com/YeonWoongJeong/GNJ/assets/112955733/b6e1dd10-fea3-43e8-87ff-3b2c018ea1f5)
 7. 투명하게 한 후 기존 좌표와 잘 맞는지 확인
